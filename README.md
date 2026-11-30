@@ -33,7 +33,7 @@ redesing soon <img width="30" src="https://github.com/user-attachments/assets/36
   <br><br>
 </td>
 <td align="left">
-<img width="80" src="https://64.media.tumblr.com/e55172c5ee55c7624e26fd0285ebd832/5001be47b4fec2e3-bf/s100x200/4b60700b96f283695c9ae42e45f9de4673787f72.gifv" />
+<img width="60" src="https://64.media.tumblr.com/e55172c5ee55c7624e26fd0285ebd832/5001be47b4fec2e3-bf/s100x200/4b60700b96f283695c9ae42e45f9de4673787f72.gifv" />
 </td>
 </tr>
 </table>
