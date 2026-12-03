@@ -20,7 +20,7 @@ redesing soon <img width="30" src="https://github.com/user-attachments/assets/36
 </div>
 
 <div align="center">
-<img width="250" src="https://github.com/user-attachments/assets/6e374613-9a40-4dfc-b8ad-aff551b4bf29" /> </div>
+<img width="250" src="https://github.com/user-attachments/assets/977d916b-b52d-4e8e-a7f8-37c3083a89b2" /> </div>
 
 <table align="center"><caption>
 <tr><td align="center">
