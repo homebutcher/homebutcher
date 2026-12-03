@@ -23,8 +23,8 @@
 <table align="center"><caption>
 <tr><td align="center">
  <img width="23" src="https://github.com/user-attachments/assets/c896ce79-b32f-4c21-8427-e5288f6ab7b9" /> 
-<a href="https://amphierotic.atabook.org/"><img width="45"src="https://atabook.org/images/logo.png"/></a> 。。<br>
-<a href="https://rentry.co/sexualdisorder"><img width="20" src="https://pbs.twimg.com/card_img/2120773511723581440/VtMTj1P_?format=webp&name=medium"/></a>   <img width="20" src="https://github.com/user-attachments/assets/4858131f-0c2a-4524-af33-8562c07002ff"/>ㅤㅤㅤ<br>
+<a href="https://amphierotic.atabook.org/"><img width="40"src="https://github.com/user-attachments/assets/a5bcb241-8dec-4032-abb8-fedbd74355d9" /></a> 。。<br>
+<a href="https://rentry.co/sexualdisorder"><img width="60" src="https://github.com/user-attachments/assets/a851fa71-a1e1-4e11-80f6-9b6058cdcaf4" /></a>   <img width="20" src="https://github.com/user-attachments/assets/4858131f-0c2a-4524-af33-8562c07002ff"/>ㅤㅤㅤ<br>
   shiny button (wip)<br>
   <a href="https://pronouns.cc/@anguish">prn.cc</a> <img width="30" src="https://github.com/user-attachments/assets/55c078b4-b800-4937-91f5-476549da5a26"/> <br>
   <img width="35" src="https://github.com/user-attachments/assets/ac903a0e-1adf-4986-b15a-730088e38749"/> lovemail(wip)
