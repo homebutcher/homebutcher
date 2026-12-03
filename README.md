@@ -22,7 +22,7 @@
 
 <table align="center"><caption>
 <tr><td align="center">
-<img width="20" src="https://github.com/user-attachments/assets/c896ce79-b32f-4c21-8427-e5288f6ab7b9" />   ㅤ
+<img width="20" src="https://github.com/user-attachments/assets/c896ce79-b32f-4c21-8427-e5288f6ab7b9" /> 
 <a href="https://amphierotic.atabook.org/"><img width="45"src="https://atabook.org/images/logo.png"/></a> 。。<br>
 <a href="https://rentry.co/sexualdisorder"><img width="20" src="https://pbs.twimg.com/card_img/2120773511723581440/VtMTj1P_?format=webp&name=medium"/></a>   <img width="20" src="https://github.com/user-attachments/assets/4858131f-0c2a-4524-af33-8562c07002ff"/>ㅤㅤㅤ<br>
   shiny button (wip)<br>
