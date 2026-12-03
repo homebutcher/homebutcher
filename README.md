@@ -39,7 +39,7 @@ redesing soon <img width="30" src="https://github.com/user-attachments/assets/36
 </table>
 
 <div align="center">
-<img width="250" src="https://github.com/user-attachments/assets/b51310a4-b625-4fdb-91b2-6d408180917"/>
+<img width="250" src="https://github.com/user-attachments/assets/b51310a4-b625-4fdb-91b2-6d4081809176"/>
 </div>
 
 
