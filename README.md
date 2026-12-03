@@ -16,11 +16,11 @@ redesing soon <img width="30" src="https://github.com/user-attachments/assets/36
 
 
 <div align="center">
-<img width="250" src="https://github.com/user-attachments/assets/e5e52fc8-c501-4eb8-8a91-0eff2442bbf2" />
+<img width="250" src="https://github.com/user-attachments/assets/b51310a4-b625-4fdb-91b2-6d4081809176" />
 </div>
 
 <div align="center">
-<img width="250" src="https://github.com/user-attachments/assets/b6a77d6e-70f3-4081-82b2-3c6962b2ecbf"/> </div>
+<img width="250" src="https://github.com/user-attachments/assets/6e374613-9a40-4dfc-b8ad-aff551b4bf29" /> </div>
 
 <table align="center"><caption>
 <tr><td align="center">
@@ -39,7 +39,7 @@ redesing soon <img width="30" src="https://github.com/user-attachments/assets/36
 </table>
 
 <div align="center">
-<img width="250" src="https://github.com/user-attachments/assets/e5e52fc8-c501-4eb8-8a91-0eff2442bbf2"/>
+<img width="250" src="https://github.com/user-attachments/assets/b51310a4-b625-4fdb-91b2-6d408180917"/>
 </div>
 
 
