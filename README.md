@@ -5,7 +5,9 @@
 <div align="center">
 <img width="250" src="https://github.com/user-attachments/assets/e8660606-600f-48a1-ba57-bed324e3d18f" />
 <br>
-
+<div align="center">
+<sub>@atraumatic　on　discord.</sub>
+<br>
 <div align="center">
 
 ![views](https://komarev.com/ghpvc/?username=HOMELANDER&color=474767&label=+devils++victim+)
